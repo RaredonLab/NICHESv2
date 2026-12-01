@@ -13,3 +13,4 @@
 ^LICENSE\.md$
 ^vignettes/articles$
 ^cran-comments\.md$
+^CITATION\.cff$
