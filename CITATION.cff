@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use NICHESv2, please cite it using the metadata below."
+type: software
+title: "NICHESv2: Spatial Cell-to-Cell Ligand-Receptor Communication Analysis"
+version: 1.0.0
+authors:
+  - given-names: Nuoya
+    family-names: Wang
+    affiliation: "Department of Anesthesiology, Yale School of Medicine"
+  - given-names: Micha Sam Brickman
+    family-names: Raredon
+    affiliation: "Department of Anesthesiology, Yale School of Medicine"
+abstract: >-
+  NICHESv2 computes ligand-receptor (LR) signaling scores between pairs of
+  cells in spatial and non-spatial single-cell transcriptomics data, extending
+  the NICHES method of Raredon et al. (2023). Results are held in a
+  memory-efficient, sparse long-format S3 class with per-cell neighborhood
+  aggregation for downstream analysis. It supports single-gene and multi-gene
+  complex ligands and receptors, and provides loaders for the ConnectomeDB2025
+  (default), FANTOM5 and OmniPath LR databases.
+keywords:
+  - cell-cell communication
+  - ligand-receptor
+  - spatial transcriptomics
+  - single-cell
+  - R package
+license: AGPL-3.0-only
+repository-code: "https://github.com/RaredonLab/NICHESv2"
+url: "https://raredonlab.github.io/NICHESv2/"
+references:
+  - type: article
+    title: "Comprehensive visualization of cell-cell interactions in single-cell and spatial transcriptomics with NICHES"
+    authors:
+      - {family-names: Raredon, given-names: Micha Sam Brickman}
+      - {family-names: Yang, given-names: J.}
+      - {family-names: Kothapalli, given-names: N.}
+      - {family-names: Lewis, given-names: W.}
+      - {family-names: Kaminski, given-names: N.}
+      - {family-names: Niklason, given-names: L. E.}
+      - {family-names: Kluger, given-names: Y.}
+    doi: 10.1093/bioinformatics/btac775
+    year: 2023
+    journal: Bioinformatics
+    volume: 39
+    start: btac775
