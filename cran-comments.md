@@ -1,10 +1,22 @@
 ## Resubmission
 
-This is a resubmission. In response to the review:
+This is a resubmission. In response to the second review:
 
-- Software names in the Description field of DESCRIPTION are now in single
-  quotes: 'NICHES', 'ConnectomeDB2025', 'FANTOM5' and 'OmniPath'. The Title
-  names no software.
+- Single quotes are removed from the Description field. The quoted terms were
+  an acronym (NICHES) and the names of three ligand-receptor databases
+  (ConnectomeDB2025, FANTOM5 and OmniPath), not software, package or API
+  names. The Title names no software.
+- The acronyms are now explained in the Description: NICHES (Niche
+  Interactions and Communication Heterogeneity in Extracellular Signaling)
+  and FANTOM5 (Functional Annotation of the Mammalian Genome 5). LR
+  (ligand-receptor) was already explained.
+- Examples, tests and the vignette no longer use more than 2 cores. The
+  package's own parallel code already defaulted to one core (`n.cores = 1L`),
+  but data.table started several threads by default. Each example now sets
+  data.table to one thread in `\dontshow{}` and restores the user's setting
+  at the end; `tests/testthat.R` and the vignette set it to one thread too.
+  With CRAN's CPU-to-elapsed timing checks turned on, no example, test or
+  vignette is reported.
 
 ## Submission
 
@@ -26,10 +38,11 @@ This is the first submission of NICHESv2, version 1.0.0.
 
   New submission
 
-  Possibly misspelled words in DESCRIPTION: Raredon, et, al, Ligand, ligand,
-  ligands, transcriptomics
+  Possibly misspelled words in DESCRIPTION: ConnectomeDB, FANTOM, OmniPath,
+  Raredon, et, al, Ligand, ligand, ligands, transcriptomics
 
-  These are spelled correctly. Raredon et al. is the cited method paper, and
+  These are spelled correctly. ConnectomeDB, FANTOM and OmniPath are the names
+  of ligand-receptor databases, Raredon et al. is the cited method paper, and
   the others are standard biology terms.
 
 On some win-builder runs (R-devel, and one of two R-release runs of the same

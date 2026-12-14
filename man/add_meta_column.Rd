@@ -50,6 +50,7 @@ If \code{col.name} already exists in \code{$cell.meta}, a message is
 emitted and the column is overwritten.
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 data(NICHESv2_example)
 
 # Add a new numeric column
@@ -71,6 +72,7 @@ new.types <- setNames(
 obj.updated <- add_meta_column(NICHESv2_example,
                                col.name   = "celltype",
                                col.values = new.types)
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }
 \seealso{

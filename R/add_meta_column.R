@@ -47,6 +47,7 @@
 #'   \code{\link{aggregate_NICHESObject}} to recompute stale aggregations.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' data(NICHESv2_example)
 #'
 #' # Add a new numeric column
@@ -68,6 +69,7 @@
 #' obj.updated <- add_meta_column(NICHESv2_example,
 #'                                col.name   = "celltype",
 #'                                col.values = new.types)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 #' @import data.table

@@ -70,11 +70,13 @@
 #' }
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' set.seed(1)
 #' co <- data.frame(x = runif(50), y = runif(50),
 #'                  row.names = paste0("cell_", 1:50))
 #' el <- create_Edgelist_Spatial(co, k = 5)
 #' el.rad <- create_Edgelist_Spatial(co, rad = 0.2)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @keywords internal
 #' @export

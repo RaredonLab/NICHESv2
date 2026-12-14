@@ -69,6 +69,7 @@
 #'   \code{NA} in ligand or receptor are silently removed.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' # ConnectomeDB2025 is the default -- no db argument needed.
 #' lrm.human <- load_LRM_database(species = "human")
 #' head(lrm.human)
@@ -91,6 +92,7 @@
 #' if (interactive()) {
 #'   lrm.op <- load_LRM_database("omnipath", species = "mouse")
 #' }
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 load_LRM_database <- function(db           = "connectomedb2025",

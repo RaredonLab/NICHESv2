@@ -38,6 +38,7 @@
 #'   Returned invisibly when \code{show.plot = TRUE}.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' data(NICHESv2_inputs)
 #'
 #' # Build a coord data.frame from the example metadata
@@ -52,6 +53,7 @@
 #'   show.plot = FALSE
 #' )
 #' head(radius.curve)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 Explore_Radius_Neighborhood <- function(

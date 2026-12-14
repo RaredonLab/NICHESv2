@@ -40,6 +40,7 @@ Extra rows (cells not in \code{$cell.list}) are silently dropped with a
 message when \code{verbose = TRUE}.
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 data(NICHESv2_example)
 
 # Build a complete replacement metadata table
@@ -58,6 +59,7 @@ obj.updated <- add_cell_meta(NICHESv2_example, new.meta)
 # New column propagates to edges
 head(obj.updated$edge.meta[, c("SendingCell", "ReceivingCell",
                                "Joint.region")])
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }
 \seealso{

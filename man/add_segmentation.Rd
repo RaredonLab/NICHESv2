@@ -35,6 +35,7 @@ cell is absent. Extra polygons for barcodes not in the object are permitted
 with a warning.
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 # NICHESv2 expects 'seg.sf' to be an sf data.frame with:
 #   * a 'cell' column matching niches.obj$cell.list
 #   * an sf geometry column of polygons (one per cell)
@@ -57,6 +58,7 @@ if (requireNamespace("sf", quietly = TRUE)) {
 
   niches.obj <- add_segmentation(NICHESv2_example, seg.sf)
 }
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }
 \seealso{

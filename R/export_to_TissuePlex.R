@@ -27,12 +27,14 @@
 #' @return Invisibly returns \code{output.path}.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' if (requireNamespace("arrow", quietly = TRUE)) {
 #'   data(NICHESv2_example)
 #'   out.file <- tempfile(fileext = ".parquet")
 #'   export_to_TissuePlex(NICHESv2_example, output.path = out.file)
 #'   unlink(out.file)
 #' }
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 export_to_TissuePlex <- function(object,

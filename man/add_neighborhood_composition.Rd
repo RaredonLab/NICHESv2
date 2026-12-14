@@ -77,6 +77,7 @@ regardless of how many directed edges connect them.
 }
 
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 data(NICHESv2_example)
 
 obj <- add_neighborhood_composition(
@@ -92,6 +93,7 @@ obj2 <- add_neighborhood_composition(
   include.self  = FALSE,
   normalize     = FALSE
 )
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }
 \seealso{

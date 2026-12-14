@@ -19,6 +19,8 @@ knitr::opts_chunk$set(
 has.seurat <- requireNamespace("SeuratObject", quietly = TRUE)
 has.rhdf5  <- requireNamespace("rhdf5", quietly = TRUE)
 has.arrow  <- requireNamespace("arrow", quietly = TRUE)
+# CRAN checks allow at most 2 cores; data.table would otherwise use several threads.
+old.dt.threads <- data.table::setDTthreads(1)
 ```
 
 NICHESv2 scores ligand-receptor (LR) signaling between individual pairs of
@@ -257,3 +259,7 @@ See `?create_NICHESObject` for every construction option,
 
 The [website](https://raredonlab.github.io/NICHESv2/) has tutorials on public
 spatial and non-spatial datasets.
+
+```{r restore-threads, include = FALSE}
+data.table::setDTthreads(old.dt.threads)
+```

@@ -7,6 +7,10 @@
 library(testthat)
 library(NICHESv2)
 
+# CRAN checks allow at most 2 cores; data.table would otherwise use several
+# threads. This file runs only in R CMD check, not in devtools::test().
+data.table::setDTthreads(1)
+
 # Auto-generate fixtures if not yet present (convenient for first-time runs)
 fixture.path <- system.file("testdata", "niches.obj.rds",
                              package = "NICHESv2", mustWork = FALSE)

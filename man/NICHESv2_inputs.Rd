@@ -39,11 +39,13 @@ The three components share barcodes and gene names so the standard
 upstream pipeline runs end-to-end without any additional data wrangling.
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 data(NICHESv2_inputs)
 str(NICHESv2_inputs, max.level = 1)
 dim(NICHESv2_inputs$count.mtx)
 table(NICHESv2_inputs$meta.data$celltype)
 head(NICHESv2_inputs$LRM.db)
+\dontshow{data.table::setDTthreads(.old.dt)}
 }
 \seealso{
 \code{\link{NICHESv2_example}} for the prebuilt

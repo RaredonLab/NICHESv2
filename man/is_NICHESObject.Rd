@@ -19,7 +19,9 @@ downstream pipelines that need to validate inputs before calling slot-aware
 helpers.
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 is_NICHESObject(list())   # FALSE
 is_NICHESObject(1:10)     # FALSE
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }

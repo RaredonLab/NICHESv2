@@ -74,6 +74,7 @@
 #'   \code{\link{add_neighborhood_composition}}
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' data(NICHESv2_example)
 #'
 #' # Edge aggregation only
@@ -86,6 +87,7 @@
 #'   cell.type.col = "celltype",
 #'   n.cores       = 1L
 #' )
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 aggregate_NICHESObject <- function(

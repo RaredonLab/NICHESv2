@@ -29,9 +29,11 @@ the source table from which the four species-specific variants
 \code{\link{ncomms8866_rat}}, \code{\link{ncomms8866_pig}}) are derived.
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 db <- load_LRM_database("fantom5", species = "human")
 head(db)
 nrow(db)
+\dontshow{data.table::setDTthreads(.old.dt)}
 }
 \seealso{
 \code{\link{load_LRM_database}} for the recommended user

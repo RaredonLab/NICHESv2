@@ -53,6 +53,7 @@ aggregation tables.
 }
 
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 set.seed(1L)
 count.mtx <- Matrix::sparseMatrix(
   i = sample(6L, 30L, replace = TRUE),
@@ -78,6 +79,7 @@ obj <- create_NICHESObject(
 # Subset to the first four cells; only fully-internal edges are kept
 sub <- obj[paste0("Cell", 1:4)]
 dim(sub)
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }
 \seealso{

@@ -54,9 +54,11 @@
 #' lists outside the standard \code{create_NICHESObject()} workflow.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' data(NICHESv2_example)
 #' nbhd <- extract_neighborhoods(NICHESv2_example$edge.list, verbose = FALSE)
 #' head(nbhd$neighborhood.meta)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @keywords internal
 #' @export

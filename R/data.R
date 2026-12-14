@@ -60,11 +60,13 @@
 #' @keywords datasets
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' data(NICHESv2_inputs)
 #' str(NICHESv2_inputs, max.level = 1)
 #' dim(NICHESv2_inputs$count.mtx)
 #' table(NICHESv2_inputs$meta.data$celltype)
 #' head(NICHESv2_inputs$LRM.db)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 NULL
 
 
@@ -109,10 +111,12 @@ NULL
 #' @keywords datasets
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' data(NICHESv2_example)
 #' print(NICHESv2_example)
 #' dim(NICHESv2_example)
 #' length(NICHESv2_example)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 NULL
 
 
@@ -164,9 +168,11 @@ NULL
 #' @keywords datasets
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' db <- load_LRM_database("fantom5", species = "human")
 #' head(db)
 #' nrow(db)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 NULL
 
 
@@ -201,9 +207,11 @@ NULL
 #' @keywords datasets
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' db <- load_LRM_database("fantom5", species = "human")
 #' head(db)
 #' nrow(db)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 NULL
 
 
@@ -239,9 +247,11 @@ NULL
 #' @keywords datasets
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' db <- load_LRM_database("fantom5", species = "mouse")
 #' head(db)
 #' nrow(db)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 NULL
 
 
@@ -277,9 +287,11 @@ NULL
 #' @keywords datasets
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' db <- load_LRM_database("fantom5", species = "rat")
 #' head(db)
 #' nrow(db)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 NULL
 
 
@@ -317,9 +329,11 @@ NULL
 #' @keywords datasets
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' db <- load_LRM_database("fantom5", species = "pig")
 #' head(db)
 #' nrow(db)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 NULL
 
 
@@ -365,9 +379,11 @@ NULL
 #' @keywords datasets
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' db <- load_LRM_database("connectomedb2025", species = "human")
 #' head(db)
 #' nrow(db)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 NULL
 
 
@@ -397,9 +413,11 @@ NULL
 #' @keywords datasets
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' db <- load_LRM_database("connectomedb2025", species = "mouse")
 #' head(db)
 #' nrow(db)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 NULL
 
 
@@ -429,9 +447,11 @@ NULL
 #' @keywords datasets
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' db <- load_LRM_database("connectomedb2025", species = "rat")
 #' head(db)
 #' nrow(db)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 NULL
 
 
@@ -463,7 +483,9 @@ NULL
 #' @keywords datasets
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' db <- load_LRM_database("connectomedb2025", species = "pig")
 #' head(db)
 #' nrow(db)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 NULL

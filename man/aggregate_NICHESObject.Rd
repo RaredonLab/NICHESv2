@@ -77,6 +77,7 @@ standard workflow.
 }
 
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 data(NICHESv2_example)
 
 # Edge aggregation only
@@ -89,6 +90,7 @@ obj <- aggregate_NICHESObject(
   cell.type.col = "celltype",
   n.cores       = 1L
 )
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }
 \seealso{

@@ -57,6 +57,7 @@ their union is taken. Genes absent in one object are implicitly zero in
 }
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 data(NICHESv2_inputs)
 build_sample <- function(cells) {
   create_NICHESObject(
@@ -78,6 +79,7 @@ merged <- merge_NICHESObjects(obj.s1, obj.s2, verbose = FALSE)
 # A pre-built list
 obj.list <- list(obj.s1, obj.s2)
 merged <- merge_NICHESObjects(obj.list, verbose = FALSE)
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }
 \seealso{

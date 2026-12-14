@@ -37,10 +37,12 @@ Two slot families are intentionally left \code{NULL}:
 All other 11 slots are populated.
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 data(NICHESv2_example)
 print(NICHESv2_example)
 dim(NICHESv2_example)
 length(NICHESv2_example)
+\dontshow{data.table::setDTthreads(.old.dt)}
 }
 \seealso{
 \code{\link{NICHESv2_inputs}} for the raw triple of inputs;
