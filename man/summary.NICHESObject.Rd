@@ -27,6 +27,7 @@ three neighborhood slots are populated, and segmentation status.
 Use \code{\link{print.NICHESObject}} for a shorter one-screen overview.
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 set.seed(1L)
 count.mtx <- Matrix::sparseMatrix(
   i = sample(6L, 30L, replace = TRUE),
@@ -51,6 +52,7 @@ obj <- create_NICHESObject(
 )
 
 summary(obj)
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }
 \seealso{

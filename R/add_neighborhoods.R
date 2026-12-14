@@ -29,6 +29,7 @@
 #'   set on the object.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' data(NICHESv2_example)
 #'
 #' # Default neighborhood: edges where BOTH endpoints lie in the same
@@ -42,6 +43,7 @@
 #' first.cell <- names(obj.nb$neighborhood.cell.list)[1]
 #' obj.nb$neighborhood.cell.list[[first.cell]]
 #' obj.nb$neighborhood.edge.list[[first.cell]]
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 add_neighborhoods <- function(niches.obj,

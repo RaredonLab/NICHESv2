@@ -25,9 +25,11 @@ and also when \code{load_LRM_database()} is called with no arguments
 (the package default).
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 db <- load_LRM_database("connectomedb2025", species = "human")
 head(db)
 nrow(db)
+\dontshow{data.table::setDTthreads(.old.dt)}
 }
 \seealso{
 \code{\link{load_LRM_database}} for the recommended user

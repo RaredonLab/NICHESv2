@@ -76,6 +76,7 @@
 #'   \code{\link{aggregate_NICHESObject}}
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' data(NICHESv2_example)
 #'
 #' obj <- add_neighborhood_composition(
@@ -91,6 +92,7 @@
 #'   include.self  = FALSE,
 #'   normalize     = FALSE
 #' )
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 add_neighborhood_composition <- function(

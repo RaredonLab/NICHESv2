@@ -64,6 +64,7 @@ distance lists, so the kd-tree is built only once regardless of how many
 radius steps are requested.
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 data(NICHESv2_inputs)
 
 # Build a coord data.frame from the example metadata
@@ -78,5 +79,6 @@ radius.curve <- Explore_Radius_Neighborhood(
   show.plot = FALSE
 )
 head(radius.curve)
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }

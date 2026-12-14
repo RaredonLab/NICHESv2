@@ -42,6 +42,7 @@
 #'   merged objects.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' # NICHESv2 expects 'seg.sf' to be an sf data.frame with:
 #' #   * a 'cell' column matching niches.obj$cell.list
 #' #   * an sf geometry column of polygons (one per cell)
@@ -64,6 +65,7 @@
 #'
 #'   niches.obj <- add_segmentation(NICHESv2_example, seg.sf)
 #' }
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 add_segmentation <- function(niches.obj, seg.sf) {

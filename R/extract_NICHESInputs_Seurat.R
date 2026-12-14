@@ -44,6 +44,7 @@
 #' }
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' if (requireNamespace("SeuratObject", quietly = TRUE)) {
 #'   data(NICHESv2_inputs)
 #'   seurat.obj <- SeuratObject::CreateSeuratObject(
@@ -62,6 +63,7 @@
 #'   )
 #'   niches.obj
 #' }
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @seealso \code{\link{create_NICHESObject}},
 #'   \code{\link{extract_NICHESInputs_AnnData}}

@@ -143,6 +143,7 @@
 #'   \code{\link{aggregate_NICHESObject}} for downstream summarization.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' data(NICHESv2_inputs)
 #'
 #' # ---- Basic spatial mode (kNN edges) ----
@@ -193,6 +194,7 @@
 #'   verbose      = FALSE
 #' )
 #' attr(obj.split, "sample.col")   # "sample"
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 create_NICHESObject <- function(count.mtx,

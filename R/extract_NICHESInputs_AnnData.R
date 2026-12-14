@@ -220,6 +220,7 @@
 #' }
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' if (requireNamespace("rhdf5", quietly = TRUE)) {
 #'   h5ad.file <- system.file("extdata", "NICHESv2_example.h5ad",
 #'                            package = "NICHESv2")
@@ -239,6 +240,7 @@
 #'   )
 #'   niches.obj
 #' }
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @seealso \code{\link{create_NICHESObject}},
 #'   \code{\link{extract_NICHESInputs_Seurat}}

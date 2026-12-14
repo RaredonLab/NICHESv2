@@ -20,6 +20,7 @@ Provided so that \code{dim(obj)} works on a \code{NICHESObject} the same
 way it does on a matrix.
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 set.seed(1L)
 count.mtx <- Matrix::sparseMatrix(
   i = sample(6L, 30L, replace = TRUE),
@@ -43,6 +44,7 @@ obj <- create_NICHESObject(
 )
 
 dim(obj)
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }
 \seealso{

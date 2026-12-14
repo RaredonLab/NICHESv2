@@ -164,6 +164,7 @@ uses \code{n.cores} for parallelism, so socket clusters are never nested.
 }
 
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 data(NICHESv2_inputs)
 
 # ---- Basic spatial mode (kNN edges) ----
@@ -214,6 +215,7 @@ obj.split <- create_NICHESObject(
   verbose      = FALSE
 )
 attr(obj.split, "sample.col")   # "sample"
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }
 \seealso{

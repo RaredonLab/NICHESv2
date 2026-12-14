@@ -100,8 +100,10 @@
 #'   \code{"NICHESObject"}, otherwise \code{FALSE}.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' is_NICHESObject(list())   # FALSE
 #' is_NICHESObject(1:10)     # FALSE
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 is_NICHESObject <- function(x) inherits(x, "NICHESObject")
@@ -126,6 +128,7 @@ is_NICHESObject <- function(x) inherits(x, "NICHESObject")
 #'   \code{\link{dim.NICHESObject}}, \code{\link{is_NICHESObject}}.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' # Build a tiny NICHESObject for demonstration
 #' set.seed(1L)
 #' count.mtx <- Matrix::sparseMatrix(
@@ -151,6 +154,7 @@ is_NICHESObject <- function(x) inherits(x, "NICHESObject")
 #'
 #' print(obj)
 #' obj            # implicit print
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 print.NICHESObject <- function(x, ...) {
@@ -245,6 +249,7 @@ print.NICHESObject <- function(x, ...) {
 #' @seealso \code{\link{print.NICHESObject}}, \code{\link{dim.NICHESObject}}.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' set.seed(1L)
 #' count.mtx <- Matrix::sparseMatrix(
 #'   i = sample(6L, 30L, replace = TRUE),
@@ -269,6 +274,7 @@ print.NICHESObject <- function(x, ...) {
 #' )
 #'
 #' summary(obj)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 summary.NICHESObject <- function(object, ...) {
@@ -357,6 +363,7 @@ summary.NICHESObject <- function(object, ...) {
 #'   \code{\link{summary.NICHESObject}} for a fuller breakdown.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' set.seed(1L)
 #' count.mtx <- Matrix::sparseMatrix(
 #'   i = sample(6L, 30L, replace = TRUE),
@@ -380,6 +387,7 @@ summary.NICHESObject <- function(object, ...) {
 #' )
 #'
 #' dim(obj)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 dim.NICHESObject <- function(x) {
@@ -408,6 +416,7 @@ dim.NICHESObject <- function(x) {
 #'   counts together.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' set.seed(1L)
 #' count.mtx <- Matrix::sparseMatrix(
 #'   i = sample(6L, 30L, replace = TRUE),
@@ -431,6 +440,7 @@ dim.NICHESObject <- function(x) {
 #' )
 #'
 #' length(obj)   # 8
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 length.NICHESObject <- function(x) length(x$cell.list)
@@ -481,6 +491,7 @@ length.NICHESObject <- function(x) length(x$cell.list)
 #' @seealso \code{\link{is_NICHESObject}} to validate the result.
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' set.seed(1L)
 #' count.mtx <- Matrix::sparseMatrix(
 #'   i = sample(6L, 30L, replace = TRUE),
@@ -506,6 +517,7 @@ length.NICHESObject <- function(x) length(x$cell.list)
 #' # Subset to the first four cells; only fully-internal edges are kept
 #' sub <- obj[paste0("Cell", 1:4)]
 #' dim(sub)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 `[.NICHESObject` <- function(x, i, ...) {

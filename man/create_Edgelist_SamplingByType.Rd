@@ -79,6 +79,7 @@ silently skipped. Type crossings where the effective cap is zero
 skipped.
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 set.seed(1)
 meta <- data.frame(
   cell.type = sample(c("ATI", "gCap", "Macro"), 300, replace = TRUE),
@@ -86,6 +87,7 @@ meta <- data.frame(
 )
 el <- create_Edgelist_SamplingByType(meta, cell.type.col = "cell.type",
                                      seed = 42L, max.cells = 50L)
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }
 \seealso{

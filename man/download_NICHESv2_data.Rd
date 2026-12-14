@@ -53,11 +53,13 @@ file stating its source, license and the changes made.
 }
 
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 \donttest{
 # Downloads about 11 MB, kept in a temporary folder here.
 inputs <- download_NICHESv2_data("ifnb", cache.dir = tempdir())
 if (!is.null(inputs)) dim(inputs$count.mtx)
 }
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }
 \references{

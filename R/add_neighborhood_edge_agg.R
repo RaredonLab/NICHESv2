@@ -105,10 +105,12 @@
 #'   \code{\link{aggregate_NICHESObject}}
 #'
 #' @examples
+#' \dontshow{.old.dt <- data.table::setDTthreads(1)}
 #' data(NICHESv2_example)
 #'
 #' obj <- add_neighborhood_edge_agg(NICHESv2_example, n.cores = 1L)
 #' head(obj$aggregations$neighborhood.edge.agg)
+#' \dontshow{data.table::setDTthreads(.old.dt)}
 #'
 #' @export
 add_neighborhood_edge_agg <- function(

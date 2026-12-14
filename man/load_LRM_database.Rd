@@ -78,6 +78,7 @@ functions in NICHESv2 handle complexes automatically.
 }
 
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 # ConnectomeDB2025 is the default -- no db argument needed.
 lrm.human <- load_LRM_database(species = "human")
 head(lrm.human)
@@ -100,5 +101,6 @@ lrm.user <- load_LRM_database(my.db,
 if (interactive()) {
   lrm.op <- load_LRM_database("omnipath", species = "mouse")
 }
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }

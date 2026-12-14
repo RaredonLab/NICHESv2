@@ -18,6 +18,7 @@ Returns the number of cells in a \code{NICHESObject}, identical to
 the way most users expect for a per-cell collection.
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 set.seed(1L)
 count.mtx <- Matrix::sparseMatrix(
   i = sample(6L, 30L, replace = TRUE),
@@ -41,6 +42,7 @@ obj <- create_NICHESObject(
 )
 
 length(obj)   # 8
+\dontshow{data.table::setDTthreads(.old.dt)}
 
 }
 \seealso{

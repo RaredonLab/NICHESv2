@@ -23,9 +23,11 @@ within the package. This is the table loaded when
 \code{load_LRM_database("connectomedb2025", species = "mouse")} is called.
 }
 \examples{
+\dontshow{.old.dt <- data.table::setDTthreads(1)}
 db <- load_LRM_database("connectomedb2025", species = "mouse")
 head(db)
 nrow(db)
+\dontshow{data.table::setDTthreads(.old.dt)}
 }
 \seealso{
 \code{\link{load_LRM_database}} for the recommended user
