@@ -28,7 +28,7 @@ This is the first submission of NICHESv2, version 1.0.0.
 - GitHub Actions: macOS 26.6 (aarch64), Windows Server 2022 (x64) and
   Ubuntu 24.04 (x64), each with R 4.6.2
 - GitHub Actions: Ubuntu 24.04, R-devel (4.7.0)
-- win-builder: Windows Server 2022 (x64), R 4.6.2 and R-devel (2026-11-17 r90926)
+- win-builder: Windows Server 2022 (x64), R 4.6.2 and R-devel (2026-12-12 r91071)
 
 ## R CMD check results
 
